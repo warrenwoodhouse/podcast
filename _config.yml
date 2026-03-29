@@ -1,12 +1,12 @@
-title: My Amazing Podcast
-description: You'll hear me talk about amazing things!
-author: My Name
-email: my@email.com
-lang: en-us
-copyright: "&#x2117; &amp; &#xA9; 2020"
+title: Warren Woodhouse Podcast
+description: You'll hear me talk about things related to gaming, photography and other stuff!
+author: Warren Woodhouse
+email: warrenwoodhouse@outlook.com
+lang: en-gb
+copyright: "&#x2117; &amp; &#xA9; 2015-present"
 logo: /assets/img/logo.png
-# baseurl: "" # the subpath of your site, e.g. /blog
-# url: "" # the base hostname & protocol for your site, e.g. http://example.com
+# baseurl: "/podcast" # the subpath of your site, e.g. /blog
+# url: "https://warrenwoodhouse.blogspot.com" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
